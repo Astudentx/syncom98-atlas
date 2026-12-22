@@ -25,11 +25,17 @@ SynCom98 Atlas 收录了从土壤中分离的 **98 株细菌**，涵盖 4 个门
 - 注释描述的是**预测功能**。确认基因表达或酶活性还需要实验证据。
 - 98 株代表菌均使用同一套 **Pfam** 模型库重新注释。共有 383,425 条蛋白获得命中，占全部预测蛋白的 83.06%。图谱为每条命中的蛋白展示最佳匹配。
 - **[MIC2](https://astudentx.github.io/syncom98-atlas/profiles/MIC2.html#functions)** 已统一使用 2022 年 4 月 D13 批次的组装和配套记录。2,988 条蛋白的长度均与注释表一致。
-- 98 株代表菌的名单和档案链接保持不变。导航树沿用 MIC2 更新前的拓扑结构。
+- 98 株代表菌的名单和档案链接保持不变。
+
+## 系统发育树
+
+2026 年 12 月 22 日，我们用 MIC2 的 D13 组装和其余 121 株原组装重新构建了无根树。GTDB-Tk 2.8.0 配合 GTDB R232 生成的 bac120 比对经筛选后保留 5,010 个氨基酸比对位置。新旧比对文件和 FastTree 2.2.0 树文件分别逐字节一致，枝长和已报告的支持度均无变化。MIC2 和 MIC3 仍互为姐妹分支。
+
+网站从 122 株树中裁剪出原来的 98 株代表菌。放射状图展示分支关系，外圈柱长表示组装大小。在 **Download data** 中，选择 **Tree topology** 可下载分支关系，选择 **Tree with branch lengths** 可下载带枝长的无根树，枝长单位为每个位点的期望替换数。裁剪时把合并路径上的枝长相加，保留代表菌之间的树上距离。两份 Newick 文件均省略节点支持度。
 
 ## 下载数据
 
-点击首页的 **Download data**，可下载菌株目录（TSV）和不含枝长的系统树（Newick）。每株菌的档案还提供基因目录（TSV）、菌株元数据（JSON）和四类 ZIP 文件。可直接查看 [ART1 的下载面板](https://astudentx.github.io/syncom98-atlas/profiles/ART1.html?files=1#overview)。
+点击首页的 **Download data**，可下载菌株目录（TSV）和两种 98 株系统树（Newick）。每株菌的档案还提供基因目录（TSV）、菌株元数据（JSON）和四类 ZIP 文件。可直接查看 [ART1 的下载面板](https://astudentx.github.io/syncom98-atlas/profiles/ART1.html?files=1#overview)。
 
 | 文件名后缀 | 内容 |
 | --- | --- |

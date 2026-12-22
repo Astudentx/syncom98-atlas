@@ -25,11 +25,17 @@ Across 150 contigs, **403,773 of 461,620 predicted CDS (87.5%)** have at least o
 - Annotations describe **predicted functions**. Establishing gene expression or enzyme activity requires experimental evidence.
 - All 98 strains were screened against the same **Pfam** library. The atlas displays the best match for each of the 383,425 proteins with a hit (83.06% of all predicted proteins).
 - **[MIC2](https://astudentx.github.io/syncom98-atlas/profiles/MIC2.html#functions)** now uses the April 2022 D13 assembly and its corresponding records. Protein lengths agree with the annotation table for all 2,988 CDS.
-- The 98 representatives and their profile links are unchanged. The navigation tree retains the original topology, which predates the MIC2 update.
+- The 98 representatives and their profile links are unchanged.
+
+## Collection phylogeny
+
+On 22 December 2026, we rebuilt the unrooted tree for the original 122 isolates with the D13 assembly of MIC2. The other 121 assemblies were unchanged. GTDB-Tk 2.8.0 with GTDB R232 produced a masked bac120 alignment of 5,010 amino acid positions. The alignment and the FastTree 2.2.0 tree matched the earlier files byte for byte, including branch lengths and reported support values. MIC2 and MIC3 remain sister tips.
+
+The atlas displays the same 98 representative tips after pruning the full tree. The radial layout shows branching order, and the outer bars show genome size. Under **Download data**, select **Tree topology** for the cladogram or **Tree with branch lengths** for the unrooted tree with distances in expected substitutions per site. Pruning preserves distances between retained tips by adding lengths along collapsed paths. Both Newick files omit internal support values.
 
 ## Download data
 
-On the homepage, select **Download data** for the strain catalog (TSV) and the collection tree (Newick, without branch lengths). Each strain profile offers a gene catalog (TSV), strain metadata (JSON) and four ZIP archives. [Open the ART1 download panel](https://astudentx.github.io/syncom98-atlas/profiles/ART1.html?files=1#overview).
+On the homepage, select **Download data** for the strain catalog (TSV) and both 98-tip trees (Newick). Each strain profile offers a gene catalog (TSV), strain metadata (JSON) and four ZIP archives. [Open the ART1 download panel](https://astudentx.github.io/syncom98-atlas/profiles/ART1.html?files=1#overview).
 
 | Archive suffix | Contents |
 | --- | --- |
